@@ -7,7 +7,7 @@
     "test": "mocha --require esm 'build/services/**/*.test.js'"
   },
   "dependencies": {
-    "express": "^4.18.2",
+    "express": "^4.22.1",
     "puppeteer": "^22.8.2",
     "jsonwebtoken": "^9.0.0",
     "fs-extra": "^10.0.0",
